@@ -27,6 +27,7 @@ curl -x "http://td-customer-YOUR_USER-country-us-sessid-run01-sesstime-30:YOUR_P
 
 - Site: [shiftip.io](https://shiftip.io)
 - Guides: [shiftip.io/guides](https://shiftip.io/guides)
-- Telegram: [@ShiftIPOfficial](https://t.me/shiftipofficial)
-- Support: [@ShiftIPIO](https://t.me/shiftipio) · `support@shiftip.io`
+- Telegram Channel: [https://t.me/shiftipofficial](https://t.me/shiftipofficial) (`@ShiftIPOfficial`)
+- Telegram Support: [https://t.me/shiftipio](https://t.me/shiftipio) (`@ShiftIPIO`)
+- Support Email: `support@shiftip.io`
 - Reviews: [Trustpilot](https://www.trustpilot.com/review/shiftip.io)
